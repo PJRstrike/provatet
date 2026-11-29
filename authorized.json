@@ -32,7 +32,8 @@
     "c541aadfe33f015d65f435bbec1f0aed19338394227c9d17cd0bf9202d134a1a",
     "93f9dc187e4a57a11f876cefa63aaf43ccf4eaeb5a730351eba10fbb7731e7d5",
     "3cb8196c810e3402649bf9e0a3e57ea626b182a1f36b30946556b940a0f08ae2",
-    "dac101713da921ca780d38e4776b1afbb09bf6b7f626e1df77e6b10274433887"
+    "dac101713da921ca780d38e4776b1afbb09bf6b7f626e1df77e6b10274433887",
+    "d3bc23ee4e51c86501ed212c793fcecfe6d7870417139f44a25ec634f3efba61"
   ],
   "licenses": [
     {
@@ -385,6 +386,17 @@
         "id": "8517333024",
         "name": "𝐏𝐔𝐓𝐑𝐀 𝐗 𝐒𝐈𝐍𝐀𝐑",
         "username": "@putzExcn"
+      }
+    },
+    {
+      "hash": "d3bc23ee4e51c86501ed212c793fcecfe6d7870417139f44a25ec634f3efba61",
+      "token": "186dee80ade6a241d114345e:0c312705a44d89974115d0a574dc3476:171994916b029be84be3d760dc90658069001575e42aa5c0cf245d57475d5787b1e590d4030a0af3743f4173075b",
+      "masked": "9219986288:••••••••••",
+      "addedAt": "2026-11-29T10:40:48.167Z",
+      "addedBy": {
+        "id": "8636002157",
+        "name": "⏤͟͟͞͞𝙏𝙍𝘾 제 𝐂𝐒 𝐊𝐎𝐓𝐎𝐑𝐈 𝐒𝐓𝐎𝐑𝐄 #𝐕𝐚𝐥𝐮𝐞𝐝",
+        "username": "@Rimuru093"
       }
     }
   ],
