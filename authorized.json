@@ -33,7 +33,8 @@
     "93f9dc187e4a57a11f876cefa63aaf43ccf4eaeb5a730351eba10fbb7731e7d5",
     "3cb8196c810e3402649bf9e0a3e57ea626b182a1f36b30946556b940a0f08ae2",
     "dac101713da921ca780d38e4776b1afbb09bf6b7f626e1df77e6b10274433887",
-    "d3bc23ee4e51c86501ed212c793fcecfe6d7870417139f44a25ec634f3efba61"
+    "d3bc23ee4e51c86501ed212c793fcecfe6d7870417139f44a25ec634f3efba61",
+    "df151dc98998d6177b77db8fd202fb6215a622d797de1ac3e7b55cd985add636"
   ],
   "licenses": [
     {
@@ -397,6 +398,17 @@
         "id": "8636002157",
         "name": "⏤͟͟͞͞𝙏𝙍𝘾 제 𝐂𝐒 𝐊𝐎𝐓𝐎𝐑𝐈 𝐒𝐓𝐎𝐑𝐄 #𝐕𝐚𝐥𝐮𝐞𝐝",
         "username": "@Rimuru093"
+      }
+    },
+    {
+      "hash": "df151dc98998d6177b77db8fd202fb6215a622d797de1ac3e7b55cd985add636",
+      "token": "2bfccd687acf4128898f0cc7:941f773ff71e61e57a97eba97404dee7:2e5c5b93df9df02849d5f35f4475abb8dcbc44da87c933a1e99833e0def13d70c38075a7b713491c6195accd93ab",
+      "masked": "9212491188:••••••••••",
+      "addedAt": "2026-12-01T16:31:36.066Z",
+      "addedBy": {
+        "id": "8852237353",
+        "name": "#027 ✞°𝑲𝒂𝒙𝒛 𝑭𝒐𝒓𝒆𝒔𝒕",
+        "username": "@pvajg"
       }
     }
   ],
