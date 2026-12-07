@@ -36,7 +36,8 @@
     "d3bc23ee4e51c86501ed212c793fcecfe6d7870417139f44a25ec634f3efba61",
     "df151dc98998d6177b77db8fd202fb6215a622d797de1ac3e7b55cd985add636",
     "3037a242f9d6521b5cb0d14b26401e04e856a91d2e7291b9ce6c3dc38b684984",
-    "66e5d128ec9e4b691d61dc8305c8f407faa73b98aa22dd788c034a9c5305e483"
+    "66e5d128ec9e4b691d61dc8305c8f407faa73b98aa22dd788c034a9c5305e483",
+    "3fff4c13fffbef39dce360b225d4bc945fe42bd3322784576cc09dc3cb545709"
   ],
   "licenses": [
     {
@@ -429,6 +430,17 @@
       "token": "ec660f7b20a51118d10c8939:41ebf71e1f4bfeb05a1df3111872cc76:2c85d1a05f9ceb4d484a7586a60af417562272dc8e38c0b481d1c6808d1ebb6a0c56a64742033ade7e83a07affc2",
       "masked": "8526216085:••••••••••",
       "addedAt": "2026-12-07T11:26:16.483Z",
+      "addedBy": {
+        "id": "6343120149",
+        "name": "stryo 𝟔𝟔𝟔 geser ke @cssyogx",
+        "username": "-"
+      }
+    },
+    {
+      "hash": "3fff4c13fffbef39dce360b225d4bc945fe42bd3322784576cc09dc3cb545709",
+      "token": "b7905d4f0eaa43216ef141bd:0f2088384432769399ca265bed76dbe6:068f4ab3fa21c17e94f619b2b0f9ef373692ee2aef4442104a3cfaa06d6e6120b6e7a5c5655089fec2ed0415e304",
+      "masked": "8526216085:••••••••••",
+      "addedAt": "2026-12-07T11:58:17.028Z",
       "addedBy": {
         "id": "6343120149",
         "name": "stryo 𝟔𝟔𝟔 geser ke @cssyogx",
