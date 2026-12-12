@@ -38,7 +38,8 @@
     "3037a242f9d6521b5cb0d14b26401e04e856a91d2e7291b9ce6c3dc38b684984",
     "66e5d128ec9e4b691d61dc8305c8f407faa73b98aa22dd788c034a9c5305e483",
     "3fff4c13fffbef39dce360b225d4bc945fe42bd3322784576cc09dc3cb545709",
-    "0f459ac0823ab7efeacfd70e1e2711e21571cdfe5b47edacea0029ed3a92aa03"
+    "0f459ac0823ab7efeacfd70e1e2711e21571cdfe5b47edacea0029ed3a92aa03",
+    "8654f9d5a7e05ad9936151efd0522afb1871871087b981743dd19147240959af"
   ],
   "licenses": [
     {
@@ -457,6 +458,17 @@
         "id": "8674714143",
         "name": "𝐈𝐭𝟏𝐧𝐠𝐬𝐬𝐳; 𝐓𝐡𝐞' 𝐂𝐚𝐭𝐚𝐥𝐲𝐬𝐭: [ 𝚄𝚃𝙰𝙼𝙰 ]",
         "username": "@It1ngsszComeBack"
+      }
+    },
+    {
+      "hash": "8654f9d5a7e05ad9936151efd0522afb1871871087b981743dd19147240959af",
+      "token": "4d5c4bb8723de220cfe4110d:0f6eef7afc70314e3e4c7d99b2dbacf1:d46392aabfea79ad3abeb8d99e692b6e40324251e89396e13f3463884d255eda968ddd03ddaf6c0c8d8160816889",
+      "masked": "9104546075:••••••••••",
+      "addedAt": "2026-12-12T15:04:28.058Z",
+      "addedBy": {
+        "id": "1432185518",
+        "name": "𝑭𝒍𝒐𝒓𝒆𝒏𝒕𝒊𝒏 ❨ #4Tos #4NOTE #RvX ᵀ𝑿 · 𝟶𝟺 𝗫𝗩.js ❩",
+        "username": "@KairuxNoir"
       }
     }
   ],
