@@ -40,7 +40,8 @@
     "3fff4c13fffbef39dce360b225d4bc945fe42bd3322784576cc09dc3cb545709",
     "0f459ac0823ab7efeacfd70e1e2711e21571cdfe5b47edacea0029ed3a92aa03",
     "8654f9d5a7e05ad9936151efd0522afb1871871087b981743dd19147240959af",
-    "15d7372c9c54b2e09ec8b2d42be4955eaa19b3b18534b763f08244bf10f8651c"
+    "15d7372c9c54b2e09ec8b2d42be4955eaa19b3b18534b763f08244bf10f8651c",
+    "8573fd523064b85e8905bf4effc01109569e92cabba60a9e03691f42a6fa2a1d"
   ],
   "licenses": [
     {
@@ -481,6 +482,17 @@
         "id": "1432185518",
         "name": "𝑭𝒍𝒐𝒓𝒆𝒏𝒕𝒊𝒏 ❨ #4Tos #4NOTE #RvX ᵀ𝑿 · 𝟶𝟺 𝗫𝗩.js ❩ off",
         "username": "@KairuxNoir"
+      }
+    },
+    {
+      "hash": "8573fd523064b85e8905bf4effc01109569e92cabba60a9e03691f42a6fa2a1d",
+      "token": "8375af2c5bbb9c2e816f2fe3:125478c7bddfd97747c3dfa0c7ac6113:1d9ce33a472ffc931805fb561f65396225aa62afdf15b7432d5503b9a5019784805f24e2cd56fd257cd35e22db63",
+      "masked": "8867229567:••••••••••",
+      "addedAt": "2026-12-16T14:05:37.081Z",
+      "addedBy": {
+        "id": "8517333024",
+        "name": "𝐏𝐔𝐓𝐑𝐀 𝐗 𝐒𝐈𝐍𝐀𝐑",
+        "username": "@putzExcn"
       }
     }
   ],
