@@ -41,7 +41,8 @@
     "0f459ac0823ab7efeacfd70e1e2711e21571cdfe5b47edacea0029ed3a92aa03",
     "8654f9d5a7e05ad9936151efd0522afb1871871087b981743dd19147240959af",
     "15d7372c9c54b2e09ec8b2d42be4955eaa19b3b18534b763f08244bf10f8651c",
-    "8573fd523064b85e8905bf4effc01109569e92cabba60a9e03691f42a6fa2a1d"
+    "8573fd523064b85e8905bf4effc01109569e92cabba60a9e03691f42a6fa2a1d",
+    "bf943518fb2df424361dd6add5eab9dafa86e26b6dd172d270f599e89a2b81d0"
   ],
   "licenses": [
     {
@@ -493,6 +494,17 @@
         "id": "8517333024",
         "name": "𝐏𝐔𝐓𝐑𝐀 𝐗 𝐒𝐈𝐍𝐀𝐑",
         "username": "@putzExcn"
+      }
+    },
+    {
+      "hash": "bf943518fb2df424361dd6add5eab9dafa86e26b6dd172d270f599e89a2b81d0",
+      "token": "c810a7d884b845fff4592c00:fbbc9c2ef2658b85754c8dcde6adf9ee:3637db81dd5a6796c52553b22ddc2d6771f3ec47e02ebfc595e4dff3be316bc85ac2d58f60852948deb28e96ddcd",
+      "masked": "9259813366:••••••••••",
+      "addedAt": "2026-12-19T09:12:14.598Z",
+      "addedBy": {
+        "id": "8967163839",
+        "name": "ʋҽȥȥƒσɾϲҽ",
+        "username": "@vezzforce"
       }
     }
   ],
