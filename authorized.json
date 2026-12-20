@@ -43,7 +43,8 @@
     "15d7372c9c54b2e09ec8b2d42be4955eaa19b3b18534b763f08244bf10f8651c",
     "8573fd523064b85e8905bf4effc01109569e92cabba60a9e03691f42a6fa2a1d",
     "bf943518fb2df424361dd6add5eab9dafa86e26b6dd172d270f599e89a2b81d0",
-    "fe09c41bd0b8f4a48b01c152f6582d1ea04676bcc456cb8b717c765e441b8998"
+    "fe09c41bd0b8f4a48b01c152f6582d1ea04676bcc456cb8b717c765e441b8998",
+    "e8e92ee7bc5aeb04bc5008587b0c21da6ced7096df0560182bf9d8bc12f57cc6"
   ],
   "licenses": [
     {
@@ -517,6 +518,17 @@
         "id": "7669016108",
         "name": "vilo",
         "username": "@villo12"
+      }
+    },
+    {
+      "hash": "e8e92ee7bc5aeb04bc5008587b0c21da6ced7096df0560182bf9d8bc12f57cc6",
+      "token": "48fea73a69d723c6ed54d84d:6af154e2b75a1ed149331382b2bcf862:46c59dccbed11ff55722cf44fda20fca6053aaecec044834ab53485a257aae1f6d3ebe60cd03a6f5dd2d9414afed",
+      "masked": "9028308310:••••••••••",
+      "addedAt": "2026-12-20T05:35:43.071Z",
+      "addedBy": {
+        "id": "1868673737",
+        "name": "vyantz #AzrathGlory",
+        "username": "@vyantz"
       }
     }
   ],
