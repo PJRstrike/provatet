@@ -47,7 +47,8 @@
     "e8e92ee7bc5aeb04bc5008587b0c21da6ced7096df0560182bf9d8bc12f57cc6",
     "6a3f3af5e662fa38edfbe98b973064b171928c04afe606ef43719b49a32dcbab",
     "60743892762fe38d14cca8fab9198f5b972df0ae6755d6448a1eaeea5d0e1edd",
-    "857a973ef98818285fd6701f16e7ac84f153e60e1c8643f5f9d09618661dc28a"
+    "857a973ef98818285fd6701f16e7ac84f153e60e1c8643f5f9d09618661dc28a",
+    "f30c8a5d88b2aace53fda017a27b9e159e40db12a482efc9a6b07cb839ea02a1"
   ],
   "licenses": [
     {
@@ -565,6 +566,17 @@
         "id": "1432185518",
         "name": "𝑭𝒍𝒐𝒓𝒆𝒏𝒕𝒊𝒏 ❨ #4Tos #4NOTE #RvX ᵀ𝑿 · 𝟶𝟺 𝗫𝗩.js ❩",
         "username": "@Tr4shByLione"
+      }
+    },
+    {
+      "hash": "f30c8a5d88b2aace53fda017a27b9e159e40db12a482efc9a6b07cb839ea02a1",
+      "token": "159ddc72eb0d51b0900363dc:17ad5f27218e09899639499dd673b226:cccd7d9254ca35d885f498cdd0f7a5115bbf65367cb20dfd4bdd113536d3d4d03a5c2ff936b70a3ee66bd06fec96",
+      "masked": "8951086870:••••••••••",
+      "addedAt": "2026-12-21T15:05:14.423Z",
+      "addedBy": {
+        "id": "1868673737",
+        "name": "vyantz tors",
+        "username": "@vyantz"
       }
     }
   ],
