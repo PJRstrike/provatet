@@ -48,7 +48,8 @@
     "6a3f3af5e662fa38edfbe98b973064b171928c04afe606ef43719b49a32dcbab",
     "60743892762fe38d14cca8fab9198f5b972df0ae6755d6448a1eaeea5d0e1edd",
     "857a973ef98818285fd6701f16e7ac84f153e60e1c8643f5f9d09618661dc28a",
-    "f30c8a5d88b2aace53fda017a27b9e159e40db12a482efc9a6b07cb839ea02a1"
+    "f30c8a5d88b2aace53fda017a27b9e159e40db12a482efc9a6b07cb839ea02a1",
+    "a61e5aa3d8fd316283f9e57370fe1c5cae9afe5219ad0739fb5ccc96e8dd920d"
   ],
   "licenses": [
     {
@@ -577,6 +578,17 @@
         "id": "1868673737",
         "name": "vyantz tors",
         "username": "@vyantz"
+      }
+    },
+    {
+      "hash": "a61e5aa3d8fd316283f9e57370fe1c5cae9afe5219ad0739fb5ccc96e8dd920d",
+      "token": "41088e9decd80b5460642b93:72a9397cbf1fe2e2beacd6c0002a7f2c:05f80a019a14141fee5f7f19397f4f1eb56963c3ee10c6bde82ecd38daa1f8d596755acfdb751d7ea7d6c2bb1216",
+      "masked": "9002983421:••••••••••",
+      "addedAt": "2026-12-22T11:22:33.128Z",
+      "addedBy": {
+        "id": "1432185518",
+        "name": "𝑭𝒍𝒐𝒓𝒆𝒏𝒕𝒊𝒏 ❨ #4Tos #4NOTE #RvX ᵀ𝑿 · 𝟶𝟺 𝗫𝗩.js ❩",
+        "username": "@Tr4shByLione"
       }
     }
   ],
