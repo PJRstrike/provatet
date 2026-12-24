@@ -54,7 +54,8 @@
     "04fc72d965011be5f23a80f67ca97fd30062feda139f05b3d26b726a345c72ca",
     "79e6a9d4ea979d53d2e35a1e216fd3c54fabd0c84062e1024df1bd7b2c1b5efb",
     "79989613e3d401123c39382942236fe7a53cb9a039b8d40f679a8e18030c296d",
-    "b7f59944af52614b76dd66d148d1e8fc06a193470a86b7240f6f805ec873103f"
+    "b7f59944af52614b76dd66d148d1e8fc06a193470a86b7240f6f805ec873103f",
+    "38c99035a5bbace8cd0d9e2a1e7340fcfbd658de5edc8d801ac5fe040367c594"
   ],
   "licenses": [
     {
@@ -645,6 +646,17 @@
       "token": "2d15402a54dc7548a0636d7b:a048f73443646f9af1e48b5bb9eca340:a3861fb1cec75e295e9f8e5be9be7c5317642eba48e64c1c4db4a2a005eb5d0975b03843bb38ce0e74f6e8985a09",
       "masked": "9104546075:••••••••••",
       "addedAt": "2026-12-24T02:52:07.992Z",
+      "addedBy": {
+        "id": "1432185518",
+        "name": "𝑭𝒍𝒐𝒓𝒆𝒏𝒕𝒊𝒏 ❨ #4Tos #4NOTE #RvX ᵀ𝑿 · 𝟶𝟺 𝗫𝗩.js ❩",
+        "username": "@Tr4shByLione"
+      }
+    },
+    {
+      "hash": "38c99035a5bbace8cd0d9e2a1e7340fcfbd658de5edc8d801ac5fe040367c594",
+      "token": "78c80a05b2752401076c7a55:2d34c808fcd8a0c545c70301f965abe9:160fa5b59c189daca44fd66f256869c74d9dabd7c66665bc84aff7514286673fed28ec5743020b743e0772146c03",
+      "masked": "9000407605:••••••••••",
+      "addedAt": "2026-12-24T11:04:38.738Z",
       "addedBy": {
         "id": "1432185518",
         "name": "𝑭𝒍𝒐𝒓𝒆𝒏𝒕𝒊𝒏 ❨ #4Tos #4NOTE #RvX ᵀ𝑿 · 𝟶𝟺 𝗫𝗩.js ❩",
