@@ -59,7 +59,8 @@
     "cc9dd269117ec24c75b9a1fff18734cc69abd6c4f21fef8698fb744d4c901378",
     "67595ff4d96ae183646d2a5577ee73ae5337842174d318aa5117a9204bb2017b",
     "476c8295a40b93af777d7e86dc3a0c1e443d76726a94241b1689b41cc2cf8cf2",
-    "36bb3ce4b637a8222e8f8087b8ecf88f9421c3ac401b44468b48d1fd6e55c6f2"
+    "36bb3ce4b637a8222e8f8087b8ecf88f9421c3ac401b44468b48d1fd6e55c6f2",
+    "6db1469f28adc965f662b63359198fd1c79a22740f80d25accb3790f5a52a7fe"
   ],
   "licenses": [
     {
@@ -709,6 +710,17 @@
         "id": "1302677028",
         "name": "⸸𝒙𝒗𝒂𝒏𝒆𝒔𝒄𝒕 𝒌𝒆𝒏𝒛𝒛 4𝒚𝒐𝒖𝒙",
         "username": "@thiskenzz"
+      }
+    },
+    {
+      "hash": "6db1469f28adc965f662b63359198fd1c79a22740f80d25accb3790f5a52a7fe",
+      "token": "6ac473de6b09de3160847932:db27dcb85bd868d3d25b81b1b91b00ff:5b6441ee96dab65fb073c68ace453088ab7982095cbf396d4ae1d5ba92b1f701171e37336f0285b33f272b9bfc68",
+      "masked": "8798229095:••••••••••",
+      "addedAt": "2026-12-27T20:43:11.746Z",
+      "addedBy": {
+        "id": "7669016108",
+        "name": "vilo",
+        "username": "@villo12"
       }
     }
   ],
