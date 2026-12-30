@@ -63,7 +63,8 @@
     "6db1469f28adc965f662b63359198fd1c79a22740f80d25accb3790f5a52a7fe",
     "ea7b482a9878cccdd6d74adaf6844f28425b168edcc1c445530f1f68a668b5b8",
     "2922ec3691171b85300d81127b64e7db326e62f02b14190600ef0c780f224ac9",
-    "2033fed0b511a58b515e921b48c5e620231b41c8bf47153fcac5029924e0bd0a"
+    "2033fed0b511a58b515e921b48c5e620231b41c8bf47153fcac5029924e0bd0a",
+    "41651874a502f0c302152c555a62c6578229270f60aeadae851fbbd847aac439"
   ],
   "licenses": [
     {
@@ -753,6 +754,17 @@
       "token": "3dd879427973d8c086ee6f86:531be8f1c86a3dd6be804e2b851bc640:8bbd5e3708c8b59b2e5b912712bc788c357a4ea436821bbe6ee1b8e6c6705e13c26bcc742f1eedd09e2465a0022b",
       "masked": "9084575703:••••••••••",
       "addedAt": "2026-12-29T15:20:10.715Z",
+      "addedBy": {
+        "id": "8759409493",
+        "name": "𝗫𝗘𝗡𝗡𝗫𝗗",
+        "username": "@xennxdofficial"
+      }
+    },
+    {
+      "hash": "41651874a502f0c302152c555a62c6578229270f60aeadae851fbbd847aac439",
+      "token": "d207b34e2e9273e7873938df:713713d796377cce1f59709b3325e0b1:800e4ab6190b3ca468af0533163809c5c86b0d16d68e02b291b60104489a2e37d2c3914b7cf7f83c8169abe3470f",
+      "masked": "8829015174:••••••••••",
+      "addedAt": "2026-12-30T11:50:11.278Z",
       "addedBy": {
         "id": "8759409493",
         "name": "𝗫𝗘𝗡𝗡𝗫𝗗",
